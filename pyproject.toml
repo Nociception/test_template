@@ -1,0 +1,7 @@
+[project]
+name = "python-data-pipeline-template"
+version = "0.1.0"
+description = "Reusable template for data engineering pipelines"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
